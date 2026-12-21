@@ -4,7 +4,7 @@ Built by **Sarang Chaudhari**
 
 > An open-silicon security framework for observing, analysing, and responding to hardware faults on Baochip-powered systems.
 
-[Code](https://github.com/sarangchaudhari635-oss/GlitchGuard.git) · [Write-up](https://github.com/sarangchaudhari635-oss/GlitchGuard/blob/main/GLITCHGUARD_Research_Report.pdf)
+[Code](https://github.com/sarangchaudhari635-oss/GlitchGuard) · [Write-up](https://github.com/sarangchaudhari635-oss/GlitchGuard/blob/main/GLITCHGUARD_Research_Report.pdf)
 
 **Tracks:** Verification, Countermeasures, Xous (Rust OS), Tooling, Other  
 **Chip features:** MMU / Xous  
